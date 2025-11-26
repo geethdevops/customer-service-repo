@@ -1,0 +1,11 @@
+piVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: customer-service-repo
+  description: This is a template from Golden path
+  annotations:
+    github.com/project-slug: /
+spec:
+  type: service
+  owner: geethdevops
+  lifecycle: experimental
